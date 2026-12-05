@@ -1,6 +1,6 @@
 ---
-title: 'Four tools for testing your checkout, and what each one is good for'
-description: 'Four checkout testing tools covering recordings, form analytics and A/B tests, with what each does, what it costs and when it is worth using.'
+title: 'Checkout tools: four ways to test yours, and what each is good for'
+description: 'Four checkout tools for testing your own, covering recordings, form analytics and A/B tests, with what each does, what it costs and when to use it.'
 pubDate: 2026-11-17
 author: editor-one
 type: insight
@@ -34,9 +34,9 @@ sources:
 draft: false
 ---
 
-Testing a checkout means answering three different questions, and no single tool answers all of them. You want to know what people actually do, where in the form they give up, and whether a change you made helped. Here are four tools that each take one of those jobs.
+Testing a checkout means answering three different questions, and no single tool answers all of them. You want to know what people actually do, where in the form they give up, and whether a change you made helped. Here are four checkout tools that each take one of those jobs, and the three guides at the end cover the free options, the numbers to watch and how to test with no tools at all.
 
-A quick note on how this list was put together. We haven't used any of these tools ourselves for this piece, so everything below comes from what each vendor says on its own pages as of 17 November 2026, and prices change, so check before you buy. We have no commercial relationship with any of them, and none of the links here earn us anything.
+A quick note on how this list was put together. We haven't used any of these tools ourselves for this piece, so everything below comes from what each vendor says on its own pages as of 17 November 2026, and prices change, so check before you buy. We last checked on 17 November 2026 and added the links to our other checkout guides on 4 December. We have no commercial relationship with any of them, and none of the links here earn us anything.
 
 ## 1. Microsoft Clarity: see what people do
 
@@ -66,7 +66,11 @@ Convert is an A/B testing platform. Its Growth plan is $399 a month, or $299 a m
 
 ## Which one first?
 
-If you're not sure where your checkout loses people, start with recordings (Clarity is free, so it costs nothing to look). If you already suspect the form, add Zuko to find the field. Leave A/B testing until you have a specific change to test and enough traffic to judge it, which is how we'd approach the tests described in our guides, such as [how to make guest checkout easy to find](/articles/how-to-improve-guest-checkout/).
+If you're not sure where your checkout loses people, start with recordings (Clarity is free, so it costs nothing to look). If you already suspect the form, add Zuko to find the field. If you'd rather not pay for anything yet, we've listed [the free checkout testing tools and where their limits sit](/articles/free-checkout-testing-tools-and-where-their-limits-sit/). Leave A/B testing until you have a specific change to test and enough traffic to judge it, which is how we'd approach the tests described in our guides, such as [how to make guest checkout easy to find](/articles/how-to-improve-guest-checkout/).
+
+## Once the tools are running
+
+A tool only helps if you know what to look at. Our guide to [the checkout analytics numbers worth watching](/articles/checkout-analytics-the-numbers-worth-watching/) covers which figures to track, and [a checkout testing checklist](/articles/a-checkout-testing-checklist-you-can-run-in-an-afternoon/) gives you something to work through on a phone and a laptop. If you'd like to start with no tools at all, there's [a free method using real orders and a stranger](/articles/how-to-test-your-checkout-without-any-tools/).
 
 ## Before you install anything
 
