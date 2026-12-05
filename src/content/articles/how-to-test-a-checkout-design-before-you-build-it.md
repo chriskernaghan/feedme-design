@@ -1,6 +1,6 @@
 ---
 title: 'How to test a checkout design before you build it'
-description: 'A practical way to test a new checkout with a clickable prototype and five people, including what to ask them to do, what to watch for and what a prototype cannot tell you.'
+description: 'A practical way to test a new checkout with a clickable prototype and five people, covering the tasks to set, what to watch for and what a prototype cannot show.'
 pubDate: 2026-12-04
 author: editor-two
 type: insight
