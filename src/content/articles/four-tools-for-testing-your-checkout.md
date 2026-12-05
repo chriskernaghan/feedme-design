@@ -42,11 +42,19 @@ A quick note on how this list was put together. We haven't used any of these too
 
 Clarity is a behaviour analytics tool with heatmaps and session recordings, and Microsoft describes it as completely free. It has a Shopify integration that looks at the checkout funnel, and it works on other sites by adding a script.
 
+![Clarity’s illustration traces a cursor path and flags repeated clicks, quick returns to a page and long stretches of scrolling.](/images/breakdowns/checkout-tools/microsoft-clarity-session-replay.webp)
+
+*If a shopper clicks Continue three times, replay the first click. Did the page give them any sign it was loading? [Illustration from Microsoft Clarity](https://apps.shopify.com/microsoft-clarity).*
+
 **Good for:** watching real sessions to find the moment someone hesitates, taps the wrong thing or leaves. **Worth knowing:** it shows you what happened. It doesn't run experiments, so you'll need something else to test a fix.
 
 ## 2. Lucky Orange: recordings with funnels and surveys
 
 Lucky Orange bundles heatmaps, recordings, funnels, surveys and live chat, and its own pages say every feature is on every plan, with the price depending on monthly sessions. A comparison page on its site lists a plan at $39 a month, or $32 a month billed annually, for up to 3,500 sessions, and a 15,000 session plan at $89 a month. Its Shopify listing mentions a free plan.
+
+![Three survey responses in Lucky Orange, each with a star rating and a blue play button.](/images/breakdowns/checkout-tools/lucky-orange-survey-recordings.webp)
+
+*Open the recording beside a three-star rating to see what happened just before that shopper answered. [Image from Lucky Orange](https://www.luckyorange.com/surveys).*
 
 The vendor also says it can record and map Shopify Plus's hosted checkout pages, which many analytics tools can't see into. That's the vendor's claim and we haven't checked it, but it's worth asking about if you're on Plus.
 
@@ -56,11 +64,19 @@ The vendor also says it can record and map Shopify Plus's hosted checkout pages,
 
 Zuko tracks what happens inside forms, and it has a Shopify app that reports at the level of individual checkout fields, which tells you which field causes hesitation, errors or abandonment. Its Shopify plans are free for 500 checkout sessions a month, then $29 a month for 5,000, $49 for 10,000 and $99 for 25,000. The vendor says it won't add automatic overage charges and will tell you when you outgrow a plan. Form tracking outside Shopify is priced separately.
 
+![Zuko’s field report shows a 10% abandonment rate for the delivery phone field, compared with 4% for the first address line.](/images/breakdowns/checkout-tools/zuko-checkout-field-abandonment.webp)
+
+*Of the shoppers who used the delivery phone field in this example, 10% left checkout there. One thing to try is entering a number with spaces to see whether the field accepts it. [Image from Zuko](https://apps.shopify.com/zuko-form-analytics).*
+
 **Good for:** finding the specific field that's costing you orders, such as an address box that keeps throwing errors. It pairs well with our guide to [clearer mobile checkout fields](/articles/how-to-clarify-mobile-checkout-fields/). **Worth knowing:** it measures where people leave and doesn't watch them, so it works best alongside recordings.
 
 ## 4. Convert: prove a change worked
 
 Convert is an A/B testing platform. Its Growth plan is $399 a month, or $299 a month billed annually, for 100,000 tested users a month, and Pro is $599, or $420 billed annually. There's no free plan, but Growth and Pro have a 15-day free trial that doesn't need a credit card.
+
+![Convert’s A/B report shows four conversions from five visitors on the original and two from two on the variation.](/images/breakdowns/checkout-tools/convert-ab-test-results.webp)
+
+*Convert shows a 25% lift for its sample goal, but only two visitors saw the new version and five saw the original. That’s too few to pick a winner. [Image from Convert](https://support.convert.com/hc/en-us/articles/204490289-Experiment-Report).*
 
 **Good for:** shops with enough traffic to run proper experiments. **Worth knowing:** an A/B test only gives a reliable answer with enough visitors, so for a smaller shop the tools above will usually tell you more for the money, and a controlled test makes sense once you have a change worth proving.
 
