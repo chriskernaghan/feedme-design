@@ -1,6 +1,6 @@
 ---
-title: 'Breaking down MUJI’s checkout: when does delivery become clear?'
-description: 'A dated walkthrough of MUJI UK’s desktop shopping flow, showing how a £12.95 diary becomes a £16.90 basket before checkout details are entered.'
+title: 'MUJI delivery charges: when does the cost become clear at checkout?'
+description: 'MUJI UK delivery charges start at £3.95 for a parcel up to 2kg. A dated walkthrough of when a shopper can see that cost, and why “Add Info” hides it.'
 pubDate: 2026-11-14
 author: editor-one
 type: breakdown
@@ -19,12 +19,31 @@ sources:
     publisher: 'MUJI UK'
     url: 'https://uk.muji.eu/checkout'
     accessed: 2026-11-14
+  - title: 'Shipping Information'
+    publisher: 'MUJI UK'
+    url: 'https://uk.muji.eu/pages/delivery-costs.html'
+    accessed: 2026-12-12
 draft: false
 ---
 
 A £12.95 diary is a small purchase. Delivery can still change how someone judges its price. We followed one item through [MUJI’s UK shop](https://uk.muji.eu/products/2027-Monthly-and-Weekly-Diary-with-Rokuy-A5-P-22182-H-000000) to see when a shopper could find the delivery charge and work out the amount they would pay.
 
 The useful finding comes before the checkout form: MUJI offers a delivery estimate in the basket. You can get a quote without supplying an email address. The opportunity is to make that option easier to recognise.
+
+## MUJI UK delivery charges at a glance
+
+If you came for the charges themselves, these are the standard parcel prices on MUJI UK’s own shipping page, which we checked on 12 December 2026:
+
+- **Up to 2kg:** £3.95
+- **2kg to 5kg:** £4.95
+- **5kg to 10kg:** £9.95
+- **10kg to 15kg:** £14.95
+- **15kg to 30kg:** £19.95
+- **Over 30kg:** £29.95
+
+The site banner advertises free delivery on orders over £85, though the shipping page doesn’t say whether that covers every weight band. A £19.95 surcharge applies once per order if it includes certain large items, mostly PP storage boxes. Furniture direct delivery is listed at £40 within the M25, £45 for England and £55 for mainland UK.
+
+The £3.95 band matches the quote we saw for the diary in November. Charges change, so check MUJI’s shipping page before relying on these figures. The rest of this breakdown looks at when, and how clearly, a shopper meets that charge.
 
 **Test conditions:** Reviewed on 14 November 2026 in remote desktop Chrome, at a browser viewport of approximately 1363 × 936 pixels. This was not a phone or touch-device test. The basket held one White Grey A5 diary, priced at £12.95. We rejected optional cookies and stayed signed out. For the shipping estimate, we selected United Kingdom and entered London with the public test postcode SW1A 1AA; the state/province field was left empty. No email, street address or payment details were entered. We stopped at the first checkout screen and placed no order.
 
